@@ -61,4 +61,4 @@ flutter:
 
 ## Preview
 
-![App Demo]()
+![App Demo](https://github.com/ingvar-m/file-manager-lite/blob/main/file_manager_lite.gif)
